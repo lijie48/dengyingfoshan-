@@ -18,6 +18,7 @@
     "vue-tsc": "^3.2.5"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.2.0",
     "vue": "^3.5.30"
   }
 }

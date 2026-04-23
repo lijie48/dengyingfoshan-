@@ -668,6 +668,7 @@ img {
     align-items: center;
     justify-content: center;
     padding: clamp(6px, 1.8vh, 18px) 0 clamp(26px, 4.8vh, 44px);
+    transform: translateY(clamp(-52px, -6.6vh, -38px));
 }
 
 .lantern-glow {
@@ -990,7 +991,7 @@ img {
 }
 
 .detail-hero {
-    margin-top: 10px;
+    margin-top: 50px;
 }
 
 .detail-lamp {
@@ -1005,8 +1006,8 @@ img {
 
 .detail-copy {
     display: grid;
-    gap: 14px;
-    margin-top: 12px;
+    gap: 30px;
+    margin-top: 26px;
 }
 
 .detail-copy img {
@@ -1277,7 +1278,7 @@ img {
 }
 
 .calendar-detail {
-    margin-top: 12px;
+    margin-top: 38px;
     padding: 0;
     border-radius: 0;
     background: transparent;
@@ -1870,9 +1871,18 @@ img {
 
 .frame-success-stage__next {
     width: min(100%, 238px);
-    margin-top: auto;
+    margin-top: 18px;
     margin-bottom: 0;
     padding: 0;
+}
+
+.frame-success-stage__progress {
+    width: calc(100% + 36px);
+    max-width: none;
+    margin-top: auto;
+    margin-left: -18px;
+    margin-right: -18px;
+    display: block;
 }
 
 .frame-success-stage__next img {
@@ -2011,9 +2021,7 @@ img {
     margin-right: -18px;
 }
 
-.design-stage__prompt {
-    width: min(100%, 220px);
-    display: block;
+.design-stage__prompt-text {
     margin-top: 18px;
 }
 
@@ -2606,7 +2614,7 @@ img {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: 4px;
+    padding-top: 26px;
 }
 
 .diy-success-stage__back {
@@ -2626,7 +2634,7 @@ img {
 .diy-success-stage__hero {
     position: relative;
     width: min(100%, 360px);
-    margin-top: 84px;
+    margin-top: 118px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -2657,13 +2665,13 @@ img {
 
 .diy-success-stage__title {
     width: min(100%, 322px);
-    margin-top: 18px;
+    margin-top: 64px;
     display: block;
 }
 
 .diy-success-stage__actions {
     width: 100%;
-    margin-top: 34px;
+    margin-top: 48px;
     display: flex;
     justify-content: center;
     gap: 18px;
@@ -3566,9 +3574,20 @@ img {
 .community-detail-main-title,
 .community-detail-meta,
 .community-detail-hero,
-.community-detail-block__body,
-.community-detail-time img {
+.community-detail-block__body {
     width: 100%;
+}
+
+.community-detail-time__title {
+    justify-self: start;
+    width: min(32%, 118px);
+    height: auto;
+}
+
+.community-detail-time__body {
+    justify-self: start;
+    width: min(56%, 208px);
+    height: auto;
 }
 
 .community-detail-meta {

@@ -1,0 +1,21 @@
+{
+    "name" : "青融彩灯",
+    "appid" : "__UNI__QINGRONG_LANTERN__",
+    "description" : "从现有 Vue 3 + Vite + TypeScript H5 迁移的 uni-app H5 工程骨架",
+    "versionName" : "0.1.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true
+    },
+    "h5" : {
+        "title" : "青融彩灯",
+        "router" : {
+            "mode" : "hash"
+        }
+    },
+    "mp-weixin" : {
+        "appid" : ""
+    },
+    "vueVersion" : "3"
+}

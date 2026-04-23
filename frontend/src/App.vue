@@ -4759,8 +4759,8 @@ function finishSceneDrag(pointerId?: number) {
           </div>
 
           <div class="community-detail-time">
-            <img :src="assets.community.detailTimeTitle" alt="活动时间" />
-            <img :src="assets.community.detailTimeBody" alt="活动时间内容" />
+            <img class="community-detail-time__title" :src="assets.community.detailTimeTitle" alt="活动时间" />
+            <img class="community-detail-time__body" :src="assets.community.detailTimeBody" alt="活动时间内容" />
           </div>
 
           <div class="community-detail-block">
@@ -4933,7 +4933,7 @@ function finishSceneDrag(pointerId?: number) {
             </div>
 
             <img class="design-stage__progress" :src="assets.process.design.progress" alt="25%进度条" />
-            <img class="design-stage__prompt" :src="assets.process.design.prompt" alt="用笔画出彩灯稿" />
+            <p class="frame-stage__prompt design-stage__prompt-text">用笔画出彩灯稿</p>
 
             <button class="design-stage__brush" type="button" @click="toggleDesignBrush">
               <img
@@ -5036,6 +5036,8 @@ function finishSceneDrag(pointerId?: number) {
             <div class="frame-success-stage__preview-wrap">
               <img class="frame-success-stage__preview" :src="assets.process.frame.previewAfter" alt="扎廊完成后" />
             </div>
+
+            <img class="frame-success-stage__progress" :src="assets.process.frame.progress" alt="50%进度条" />
 
             <button class="frame-success-stage__next" type="button" @click="goToFrameNextStep">
               <img :src="assets.process.frame.nextStepButton" alt="进入扪衬步骤" />

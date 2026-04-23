@@ -1,0 +1,156 @@
+{
+  "easycom": {
+    "autoscan": true
+  },
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#f7ecd2",
+    "backgroundTextStyle": "dark"
+  },
+  "pages": [
+    {
+      "path": "pages/onboarding/index",
+      "style": {
+        "navigationBarTitleText": "引导页"
+      }
+    },
+    {
+      "path": "pages/login/welcome",
+      "style": {
+        "navigationBarTitleText": "欢迎登录"
+      }
+    },
+    {
+      "path": "pages/login/phone",
+      "style": {
+        "navigationBarTitleText": "手机号登录"
+      }
+    },
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/calendar/index",
+      "style": {
+        "navigationBarTitleText": "花灯日历"
+      }
+    },
+    {
+      "path": "pages/history/index",
+      "style": {
+        "navigationBarTitleText": "彩灯历史"
+      }
+    },
+    {
+      "path": "pages/category/index",
+      "style": {
+        "navigationBarTitleText": "彩灯分类"
+      }
+    },
+    {
+      "path": "pages/kinds/index",
+      "style": {
+        "navigationBarTitleText": "彩扎灯种类"
+      }
+    },
+    {
+      "path": "pages/make/index",
+      "style": {
+        "navigationBarTitleText": "制作"
+      }
+    },
+    {
+      "path": "pages/diy/design",
+      "style": {
+        "navigationBarTitleText": "设计"
+      }
+    },
+    {
+      "path": "pages/diy/frame",
+      "style": {
+        "navigationBarTitleText": "扎廊"
+      }
+    },
+    {
+      "path": "pages/diy/cover",
+      "style": {
+        "navigationBarTitleText": "扪衬"
+      }
+    },
+    {
+      "path": "pages/diy/pattern",
+      "style": {
+        "navigationBarTitleText": "图案粘贴"
+      }
+    },
+    {
+      "path": "pages/diy/assemble",
+      "style": {
+        "navigationBarTitleText": "装配"
+      }
+    },
+    {
+      "path": "pages/diy/success",
+      "style": {
+        "navigationBarTitleText": "制作成功"
+      }
+    },
+    {
+      "path": "pages/science/index",
+      "style": {
+        "navigationBarTitleText": "制作科普"
+      }
+    },
+    {
+      "path": "pages/scene/index",
+      "style": {
+        "navigationBarTitleText": "场景"
+      }
+    },
+    {
+      "path": "pages/scene/festival",
+      "style": {
+        "navigationBarTitleText": "元宵灯市"
+      }
+    },
+    {
+      "path": "pages/community/index",
+      "style": {
+        "navigationBarTitleText": "社区"
+      }
+    },
+    {
+      "path": "pages/community/plaza",
+      "style": {
+        "navigationBarTitleText": "活动广场"
+      }
+    },
+    {
+      "path": "pages/community/detail",
+      "style": {
+        "navigationBarTitleText": "活动详情"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/mine/honor",
+      "style": {
+        "navigationBarTitleText": "荣誉墙"
+      }
+    },
+    {
+      "path": "pages/mine/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏"
+      }
+    }
+  ]
+}

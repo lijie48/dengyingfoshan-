@@ -1,0 +1,28 @@
+export const routes = {
+  onboarding: '/pages/onboarding/index',
+  loginWelcome: '/pages/login/welcome',
+  loginPhone: '/pages/login/phone',
+  home: '/pages/home/index',
+  calendar: '/pages/calendar/index',
+  history: '/pages/history/index',
+  category: '/pages/category/index',
+  kinds: '/pages/kinds/index',
+  make: '/pages/make/index',
+  diyDesign: '/pages/diy/design',
+  diyFrame: '/pages/diy/frame',
+  diyCover: '/pages/diy/cover',
+  diyPattern: '/pages/diy/pattern',
+  diyAssemble: '/pages/diy/assemble',
+  diySuccess: '/pages/diy/success',
+  science: '/pages/science/index',
+  scene: '/pages/scene/index',
+  sceneFestival: '/pages/scene/festival',
+  community: '/pages/community/index',
+  communityPlaza: '/pages/community/plaza',
+  communityDetail: '/pages/community/detail',
+  mine: '/pages/mine/index',
+  mineHonor: '/pages/mine/honor',
+  mineFavorites: '/pages/mine/favorites',
+} as const
+
+export type AppRoute = (typeof routes)[keyof typeof routes]

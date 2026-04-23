@@ -18,6 +18,9 @@ replay_pid*.log
 frontend/node_modules/
 frontend/dist/
 frontend/dist-ssr/
+**/node_modules/
+**/unpackage/
+**/.hbuilderx/
 
 # Backend build output
 backend/target/

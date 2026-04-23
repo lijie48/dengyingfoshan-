@@ -1,0 +1,62 @@
+$theme-bg: #f7ecd2;
+$theme-card: rgba(255, 247, 228, 0.92);
+$theme-primary: #8f1f14;
+$theme-secondary: #c47f2b;
+$theme-text: #402616;
+$theme-muted: rgba(64, 38, 22, 0.68);
+$tabbar-height: 136rpx;
+$page-padding: 32rpx;
+$radius-lg: 32rpx;
+$radius-md: 24rpx;
+$shadow-soft: 0 20rpx 50rpx rgba(84, 36, 15, 0.12);
+
+.mobile-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 0 0 calc(#{$tabbar-height} + env(safe-area-inset-bottom));
+}
+
+.page-scroll {
+  min-height: 100vh;
+  padding: 32rpx $page-padding 48rpx;
+}
+
+.glass-card {
+  background: $theme-card;
+  border: 2rpx solid rgba(143, 31, 20, 0.08);
+  border-radius: $radius-lg;
+  box-shadow: $shadow-soft;
+  backdrop-filter: blur(12px);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+  color: $theme-text;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.full-image {
+  width: 100%;
+  display: block;
+}
+
+.primary-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.safe-bottom {
+  padding-bottom: calc(24rpx + env(safe-area-inset-bottom));
+}
